@@ -28,7 +28,12 @@ commands:
   example: '&4This is a command example!'
   plugins: '&eThis message replace /plugins'
 ```
-  
+
+Permissões:
+```
+jcmds.admin - permite modificar os comandos in-game
+```
+
 É muito fácil de usar, é simples!
   
 Estou trabalhando em uma nova versão com novas opções como, por exemplo, alias (atalhos) para comandos...
