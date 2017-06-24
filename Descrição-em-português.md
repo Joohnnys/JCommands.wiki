@@ -29,4 +29,4 @@ jcmds.admin - permite modificar os comandos in-game
 
 É muito fácil de usar, é simples!
   
-Estou trabalhando em uma nova versão com novas opções como, por exemplo, alias (atalhos) para comandos...
+Estou trabalhando em uma nova versão com novas opções como, por exemplo, link externo clicando no chat
