@@ -5,29 +5,22 @@ Um plugin muito simples para adicionar, mudar ou remover comandos com mensagens 
 
 Comandos:
 ```
-/JCmds add COMANDO MENSAGEM
-/JCmds set COMANDO MENSAGEM
-/JCmds del COMANDO 
-/JCmds reload<code></pre>
+/JCmds TIPO [add/set/del] COMANDO [message/alias]
+Tipos: message(msg) / aliases(alias)
+
+Para alterar a linha de um comando de mensagem use:
+/JCmds msg set COMANDO line # MENSAGEM
+Troque # pelo número da linha
+
+/JCmds disable COMANDO
+/JCmds enable COMANDO
+/JCmds reload
 ```
 
 É muito fácil adicionar, alterar e remover comandos de mensagens pelo jogo ou pelo console,
 mas você também pode editar facilmente pela Config.yml
 
-
-Config.yml
-```
-#Languages available: en_US, pt_BR
-#You can customize the language file!
-lang: en_US
-
-#Register commands here.
-#Commands registred in-game or in console will automatically registred here.
-commands:
-  exemplo: '&4Isto é um exemplo de comando!'
-  example: '&4This is a command example!'
-  plugins: '&eThis message replace /plugins'
-```
+[Config.yml](src/config.yml)
 
 Permissões:
 ```
